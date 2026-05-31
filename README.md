@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hola, soy Isidro Gajardo 👋
 
-<!--
-**Isidro-Gajardo/Isidro-Gajardo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero en Informática orientado a la Inteligencia Artificial.
+Recién titulado (2025) con foco en ML, NLP y aplicaciones con LLMs.
 
-Here are some ideas to get you started:
+## Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Titulado en Ingeniería en Informática — Universidad Santo Tomás 2025
+- Experiencia en desarrollo frontend con React.js
+- Construyendo proyectos de IA aplicada con Python y Claude API
+- Actualmente cursando: Fundamentos de IA (Cisco + IBM SkillsBuild) y Claude 101
+
+## Proyectos destacados
+
+### DocMind — RAG para PDFs
+Chatbot que permite hacer preguntas sobre documentos PDF.
+Muestra en qué página exacta está cada respuesta con resaltado visual.
+**Stack:** Python · FastAPI · ChromaDB · Claude API · React · Tailwind
+🔗 [Ver repositorio](https://github.com/Isidro-Gajardo/docmind-rag)
+
+---
+
+### Job Fit Analyzer
+Analiza la compatibilidad entre un perfil profesional y una oferta de trabajo usando IA.
+**Stack:** Python · Flask · Claude API · HTML/CSS/JS
+🔗 [Ver repositorio](https://github.com/Isidro-Gajardo/job-fit-analyzer)
+
+---
+
+### Predictor de Salarios Tech 2025
+Modelo ML que predice salarios de desarrolladores con datos reales de 49.191 encuestados.
+Hallazgo: usar IA es el 3er factor más importante en el salario, sobre el nivel educativo.
+**Stack:** Python · pandas · scikit-learn · Jupyter
+🔗 [Ver repositorio](https://github.com/Isidro-Gajardo/salary-predictor-tech)
+
+---
+
+### Análisis de Sentimiento en Español
+Clasificador NLP para reseñas de apps chilenas usando modelo BERT en español.
+**Stack:** Python · pysentimiento · HuggingFace · pandas
+🔗 [Ver repositorio](https://github.com/Isidro-Gajardo/sentiment-analysis-espanol)
+
+## Tecnologías
+
+**IA & Data**
+Python · pandas · scikit-learn · HuggingFace · Claude API · ChromaDB · LangChain
+
+**Desarrollo**
+React · JavaScript · FastAPI · Flask · HTML · CSS · Tailwind
+
+**Herramientas**
+Git · GitHub · Jupyter · Linux
+
+## Contacto
+
+- LinkedIn: [linkedin.com/in/isidro-gajardo-velasquez-54169b348](https://linkedin.com/in/isidro-gajardo-velasquez-54169b348)
+- Email: infoisidrogajardo@gmail.com
