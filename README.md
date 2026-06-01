@@ -16,7 +16,7 @@ Recién titulado (2025) con foco en ML, NLP y aplicaciones con LLMs.
 Chatbot que permite hacer preguntas sobre documentos PDF.
 Muestra en qué página exacta está cada respuesta con resaltado visual.
 **Stack:** Python · FastAPI · ChromaDB · Claude API · React · Tailwind
-🔗 [Ver repositorio](https://github.com/Isidro-Gajardo/docmind-rag)
+🔗 [Ver repositorio](https://github.com/Isidro-Gajardo/docmind-rag) · [Demo en vivo](https://docmind-frontend-ses2.onrender.com)
 
 ---
 
