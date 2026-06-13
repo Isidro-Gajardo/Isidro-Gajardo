@@ -20,6 +20,14 @@ Muestra en qué página exacta está cada respuesta con resaltado visual.
 
 ---
 
+### Mi Biblioteca — App Android en Google Play
+Lector de PDFs con modo lectura inteligente, subrayados con 4 colores,
+búsqueda de texto y OCR offline para documentos escaneados. 100% offline.
+**Stack:** Flutter · Dart · Hive · Google MLKit · syncfusion_flutter_pdf
+🔗 [Ver repositorio](https://github.com/Isidro-Gajardo/mi-biblioteca) · [Descargar en Google Play](https://play.google.com/store/apps/details?id=com.isidrogajardo.mi_biblioteca)
+
+---
+
 ### Job Fit Analyzer
 Analiza la compatibilidad entre un perfil profesional y una oferta de trabajo usando IA.
 **Stack:** Python · Flask · Claude API · HTML/CSS/JS
